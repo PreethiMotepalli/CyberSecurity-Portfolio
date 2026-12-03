@@ -1,80 +1,70 @@
-# CyberSecurity-Portfolio
+# Preethi Motepalli
 
-Cybersecurity professionals use portfolios to demonstrate their security education, skills, and knowledge. Professionals typically use portfolios when they apply for jobs to show potential employers that they are passionate about their work and can do the job they are applying for. 
-
-Portfolios are more in-depth than a resume, which is typically a one-to-two-page summary of relevant education, work experience, and accomplishments. You will have the opportunity to develop a resume, and finalize your portfolio, in the last course of this program.
-
----
-
-## Options for Creating Your Portfolio
-
-There are many ways to present a portfolio, including self-hosted and online options such as:
-* Documents folder
-* Google Drive or Dropbox™
-* Google Sites
-* Git repository
-
-### Option 1: Documents Folder
-**Description:** A documents folder is a folder created and saved to your computer’s hard drive. You manage the folder, subfolders, documents, and images within it.
-
-Document folders allow you to have direct access to your documentation. Ensuring that your professional documents, images, and other information are well-organized can save you a lot of time when you’re ready to apply for jobs. For example, you may want to create a main folder titled something like `Professional documents`, with subfolders such as:
-* `Resume`
-* `Education`
-* `Portfolio documents`
-* `Cybersecurity tools`
-* `Programming`
-
-**Setup:** Document folders can be created in multiple ways, depending on the type of computer you are using. If you’re unsure about how to create a folder on your device, search the internet for instructional videos or documents related to your operating system.
+**Location:** Vijayawada, India | **Email:** preethim12202@gmail.com | **Phone:** +91-9502800633  
+**TryHackMe:** [preethim12202](https://tryhackme.com/p/preethim12202) | **GitHub:** [CyberSecurity-Portfolio](https://github.com/PreethiMotepalli/CyberSecurity-Portfolio/tree/main/CTF_Scripts/TryHackMe_Solutions) | **Medium:** [@preethim12202](https://medium.com/@preethim12202/management-wants-a-word-1a603c505ffd)
 
 ---
 
-### Option 2: Google Drive or Dropbox™
-**Description:** Google Drive and Dropbox offer similar features that allow you to store your professional documentation on a cloud platform. Both options also have file-sharing features, so you can easily share your portfolio documents with potential employers. Any additions or changes you make to a document within that folder will be updated automatically for anyone with access to your portfolio.
+## Professional Summary
 
-Similar to a documents folder, keeping your Google Drive or Dropbox-based portfolio well-organized will be helpful as you begin or progress through your career.
-
-**Setup:** To learn how to upload and share files on these applications, visit the Google Drive and Dropbox websites for more information.
+Cybersecurity student with hands-on lab experience in SOC operations, network analysis, attack simulation, and digital forensics. Actively building practical skills through security labs and projects. Seeking an entry-level **SOC Analyst / VAPT** role.
 
 ---
 
-### Option 3: Google Sites
-**Description:** Google Sites and similar website hosting options have a variety of easy-to-use features to help you present your portfolio items, including customizable layouts, responsive webpages, embedded content capabilities, and web publishing.
+## Technical Skills
 
-Responsive webpages automatically adjust their content to fit a variety of devices and screen sizes. This is helpful because potential employers can review your content using any device and your media will display just as you intend. When you’re ready, you can publish your website and receive a unique URL. You can add this link to your resume so hiring managers can easily access your work.
-
-**Setup:** To learn how to create a website in Google Sites, visit the Google Sites website.
-
----
-
-### Option 4: Git Repository
-**Description:** A Git repository is a folder within a project. In this instance, the project is your portfolio, and you can use your repository to store the documents, labs, and screenshots you complete during each course of the certificate program. There are several Git repository sites you can use, including:
-* GitLab
-* Bitbucket™
-* GitHub
-
-Each Git repository allows you to showcase your skills and knowledge in a customizable space. To create an online project portfolio on any of the repositories listed, you need to use a version of Markdown.
-
-**Setup:** To learn about how to create a GitHub account and use Markdown, follow the steps outlined in the document *Get started with GitHub*.
+* **Domains:** SOC Operations, Incident Response, Vulnerability Assessment, Digital Forensics
+* **Security Tools:** SIEM, EDR, IDS, Packet Analysis Tools, Vulnerability Scanners
+* **Networking:** TCP/IP, DNS, HTTP/HTTPS, Firewalls
+* **Frameworks:** MITRE ATT&CK, OWASP Top 10
+* **Programming/Scripting:** Python, Bash
 
 ---
 
-## Portfolio Projects
+## Academic Projects & Labs
 
-Throughout the certificate program, you will have multiple opportunities to develop items to include in your portfolio:
-- [ ] Drafting a professional statement
-- [ ] Conducting a security audit
-- [ ] Analyzing network structure and security
-- [ ] Using Linux commands to manage file permissions
-- [ ] Applying filters to SQL queries
-- [ ] Identifying vulnerabilities for a small business
-- [ ] Documenting incidents with an incident handler’s journal
-- [ ] Importing and parsing a text file in a security-related scenario
-- [ ] Creating or revising a resume
+### Virtual SOC Deployment & Threat Monitoring (Splunk & Wazuh)
+* Architected a virtual Security Operations Center using **Splunk** for log aggregation and **Wazuh** for endpoint detection and response (EDR).
+* Ingested multi-source logs, built custom correlation dashboards, and analyzed the Splunk BOT dataset to reconstruct multi-stage cyber attack scenarios.
 
-> **Note:** Do not include any private, copyrighted, or proprietary documents in your portfolio. Also, if you use one of the sites described in this reading, keep your site set to **private** until it is finalized.
+### Memory Forensics & Digital Investigation
+* Extracted and analyzed RAM memory dumps from infected endpoints using **Volatility** to identify rogue processes, injection techniques, and hidden network connections.
+
+### Full Attack Simulation & Network Traffic Analysis
+* Executed complete kill-chain simulations in isolated virtual environments (reconnaissance, exploitation, privilege escalation) and captured raw packets with **Wireshark** to identify Indicators of Compromise (IOCs).
 
 ---
 
-## Key Takeaways
+## Professional Experience
 
-Now that you’re aware of some options for creating and hosting a professional portfolio, you can consider
+### AI Trainer & Code Evaluator (RLHF) — Outlier AI
+*Nov 2024 – May 2026*
+* Evaluated and provided qualitative feedback on AI-generated responses using Reinforcement Learning from Human Feedback (RLHF) to refine model accuracy and alignment.
+* Designed and tested complex code-related and technical security prompts, validating AI responses and engineering detailed solutions to address model vulnerabilities.
+* Labeled complex datasets and conducted gap analysis to improve model comprehension in technical domains.
+
+---
+
+## Education
+
+* **Master of Science in Computer Science** — University of Maryland, Baltimore County, USA *(Jan 2022 – Dec 2023)*
+* **Bachelor of Technology in Information Technology** — Velagapudi Ramakrishna Siddhartha Engineering College *(June 2017 – July 2021)*
+
+---
+
+## Certifications
+
+* **AWS Certified Cloud Practitioner** — Credential ID: `65a4fa0214c94cdbb9e7f0de73c7a789`
+* **Google Cybersecurity Professional** — [View Credential](https://www.coursera.org/account/accomplishments/professional-cert/G7WKJ0ALRL6R)
+* **Tutedude Cyber Security** — Certificate ID: `TD-PREE-CS-1259`
+
+---
+
+## Additional Links & Write-Ups
+
+* **TryHackMe Profile:** [https://tryhackme.com/p/preethim12202](https://tryhackme.com/p/preethim12202)
+* **CTF Write-Ups:** [GitHub TryHackMe Solutions](https://github.com/PreethiMotepalli/CyberSecurity-Portfolio/tree/main/CTF_Scripts/TryHackMe_Solutions)
+* **Technical Writing (Medium):** [Management Wants a Word](https://medium.com/@preethim12202/management-wants-a-word-1a603c505ffd)
+```[cite: 1, 2]
+
+*(Note: I also fixed a minor spacing typo in your GitHub URL from `Preethi Motepalli` to `PreethiMotepalli` and corrected OCR `Al` to `AI` so all links and text work smoothly on GitHub).*
