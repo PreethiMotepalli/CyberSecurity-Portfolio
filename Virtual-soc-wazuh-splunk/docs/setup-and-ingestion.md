@@ -67,7 +67,8 @@ index=wazuh agent.name="Windows10-VM" | spath | stats count by rule.level | sort
 Observed rule level counts in the chart: level 3 (60), level 5 (34), and level 7 (2).
 
 ## Conclusion:
-- This project demonstrates a working home-lab SOC workflow connecting an Ubuntu server (192.168.0.109) and a Windows 10 endpoint (Windows10-VM, Agent ID 001) across Wazuh and Splunk Enterprise (10.6.2.5). By verifying active agent reporting, enabling Splunk receiving on port 9997, searching 585 ingested JSON events in index=wazuh, simulating failed runas logon attempts and hosts file edits, and building panels in the Virtual SOC - Windows 10 Threat Monitoring dashboard, the setup validates end-to-end log collection and visual triage.`
+This project demonstrates a working home-lab SOC workflow connecting an Ubuntu server (192.168.0.109) and a Windows 10 endpoint (Windows10-VM, Agent ID 001) across Wazuh and Splunk Enterprise (10.6.2.5). By verifying active agent reporting, enabling Splunk receiving on port 9997, searching 585 ingested JSON events in index=wazuh, simulating failed runas logon attempts and hosts file edits, and building panels in the Virtual SOC - Windows 10 Threat Monitoring dashboard, the setup validates end-to-end log collection and visual triage.`
+
 ![save dashboard panel](../screenshots/10-dashboard.png)
 ![dashboard-virtual-SOC](../screenshots/11-dashboard-virtual-SOC.png)
 ![dashboard-VSOC](../screenshots/12-dashboard-VSOC.png)
