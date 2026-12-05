@@ -25,7 +25,7 @@ Run `agent_control` on the Ubuntu server to confirm the Windows 10 agent is acti
 ```bash
 sudo /var/ossec/bin/agent_control -l
 ```
-![Wazuh Agent Status](blob/main/Virtual-soc-wazuh-splunk/screenshots/01-agent-status.png)
+![Wazuh Agent Status](../screenshots/01-agent-status.png)
 
 ## 2. Configure Splunk Receiving & Query index=wazuh
 * Open Splunk Web at `http://192.168.0.109:8000.`
