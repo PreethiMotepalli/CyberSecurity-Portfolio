@@ -26,11 +26,11 @@ A hands-on red-to-blue exercise using Kali Linux and Metasploitable2 in VirtualB
 
 ### Before: FTP exposed
 
-![Initial Nmap results showing FTP on port 21 and vsftpd 2.3.4](../screenshots/02-img.png)
+![Initial Nmap results showing FTP on port 21 and vsftpd 2.3.4](/screenshots/02-img.png)
 
 ### After: FTP no longer listed as open
 
-![Post-change Nmap results beginning with SSH on port 22, with FTP on port 21 absent from the visible open-port list](../screenshots/19-img.png)
+![Post-change Nmap results beginning with SSH on port 22, with FTP on port 21 absent from the visible open-port list](/screenshots/19-img.png)
 
 ## Repository guide
 
