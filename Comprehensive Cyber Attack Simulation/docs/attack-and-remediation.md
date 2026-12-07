@@ -26,19 +26,19 @@ nmap -sVC -T4 10.0.2.9
 
 The visible results included **21/tcp open, FTP, vsftpd 2.3.4**. Nmap also reported anonymous FTP login and unencrypted FTP control/data connections. Other services were exposed, including SSH and Telnet; this exercise focused on the FTP path rather than attempting to remediate the whole host. The screenshots show only portions of the complete scan output.
 
-![Victim interface showing 10.0.2.9](../assets/screenshots/01-image1.png)
+![Victim interface showing 10.0.2.9](../screenshots/01-img.png)
 
 *Evidence 01 — Metasploitable2 interface and target address.*
 
-![Initial Nmap scan showing FTP, SSH, Telnet and other services](../assets/screenshots/02-image2.png)
+![Initial Nmap scan showing FTP, SSH, Telnet and other services](../screenshots/02-img.png)
 
 *Evidence 02 — Initial service/version scan; port 21 is identified as vsftpd 2.3.4.*
 
-![Continuation of the initial Nmap scan showing further service and host information](../assets/screenshots/03-image3.png)
+![Continuation of the initial Nmap scan showing further service and host information](../screenshots/03-img.png)
 
 *Evidence 03 — Additional visible scan output and host information.*
 
-![Close-up of FTP service and anonymous login findings](../assets/screenshots/04-image4.png)
+![Close-up of FTP service and anonymous login findings](../screenshots/04-img.png)
 
 *Evidence 04 — Close-up of the same FTP finding, not an independent second scan.*
 
@@ -53,19 +53,19 @@ use exploit/unix/ftp/vsftpd_234_backdoor
 
 The operator reported setting `RHOSTS` to the target address. The screenshot shows `LHOST` set to the Kali address and the exploit being run; the RHOSTS-setting command itself is not visible. Metasploit reported a backdoor spawn and an opened Meterpreter session. The preliminary automated check's wording was only that the target *appeared* vulnerable; the subsequent session message is the evidence of access in this run.
 
-![Starting Metasploit Framework](../assets/screenshots/05-image5.png)
+![Starting Metasploit Framework](../screenshots/05-img.png)
 
 *Evidence 05 — Metasploit console started.*
 
-![Metasploit search results for vsftpd modules](../assets/screenshots/06-image6.png)
+![Metasploit search results for vsftpd modules](../screenshots/06-img.png)
 
 *Evidence 06 — Search results include the 2.3.4 backdoor module.*
 
-![Selecting the vsftpd backdoor module](../assets/screenshots/07-image7.png)
+![Selecting the vsftpd backdoor module](../screenshots/07-img.png)
 
 *Evidence 07 — Backdoor module selected.*
 
-![Exploit output reporting a spawned backdoor and an opened Meterpreter session](../assets/screenshots/08-image8.png)
+![Exploit output reporting a spawned backdoor and an opened Meterpreter session](../screenshots/08-img.png)
 
 *Evidence 08 — Metasploit reports a Meterpreter session from the target to the Kali listener.*
 
@@ -73,7 +73,7 @@ The operator reported setting `RHOSTS` to the target address. The screenshot sho
 
 From Meterpreter, the `shell` command opened a command shell. The screenshot shows `pwd` returning `/root` and `sudo -l` reporting that user `root` could run commands as all users. This supports a **root-identified shell context**. No `id` or `whoami` output is shown, and the evidence does not show a separate privilege-escalation action.
 
-![Shell output showing /root and sudo privileges for root](../assets/screenshots/09-image9.png)
+![Shell output showing /root and sudo privileges for root](../screenshots/09-img.png)
 
 *Evidence 09 — Shell and privilege inspection.*
 
@@ -94,15 +94,15 @@ download //tmp/exfil_test.txt /home/kali/exfil_test.txt
 
 Meterpreter reported the download complete, and a subsequent Kali directory listing showed a 41-byte file at the destination. The evidence does not show a local content read or a checksum comparison, so byte-for-byte integrity was not independently verified. The filename and contents were test data, not actual sensitive data.
 
-![Creating and displaying the harmless test file](../assets/screenshots/10-image10.png)
+![Creating and displaying the harmless test file](../screenshots/10-img.png)
 
 *Evidence 10 — Dummy file creation and content.*
 
-![Meterpreter listing of the victim file and completed download](../assets/screenshots/11-image11.png)
+![Meterpreter listing of the victim file and completed download](../screenshots/11-img.png)
 
 *Evidence 11 — Remote file listing and reported transfer completion.*
 
-![Kali home directory listing showing the downloaded file](../assets/screenshots/12-image12.png)
+![Kali home directory listing showing the downloaded file](../screenshots/12-img.png)
 
 *Evidence 12 — A 41-byte destination file appears in Kali's home directory.*
 
@@ -117,11 +117,11 @@ ls -la /tmp/
 
 The second listing no longer displayed the file. This confirms removal from the shown victim directory, **not** removal of the copy on Kali or any other possible copies. The modification times shown in the two victim-file screenshots differ; the reason is not established by the evidence.
 
-![Victim /tmp directory listing with the dummy file](../assets/screenshots/13-image13.png)
+![Victim /tmp directory listing with the dummy file](../screenshots/13-img.png)
 
 *Evidence 13 — Victim-side file before deletion.*
 
-![Removal of the dummy file and victim directory listing afterward](../assets/screenshots/14-image14.png)
+![Removal of the dummy file and victim directory listing afterward](../screenshots/14-img.png)
 
 *Evidence 14 — Victim-side deletion and subsequent listing.*
 
@@ -141,11 +141,11 @@ grep -Rin vsftpd /etc/xinetd.conf /etc/xinetd.d 2>/dev/null
 
 This explained why looking for a standalone `/etc/init.d/vsftpd` service was not the right way to manage the FTP listener in this setup. A package-manager query in the lab reported vsftpd as not installed as a Debian package; this does not contradict a program being present or launched outside that package record. The evidence does not establish exactly how the binary was installed.
 
-![Filtered listener output showing xinetd on port 21](../assets/screenshots/15-image15.png)
+![Filtered listener output showing xinetd on port 21](../screenshots/15-img.png)
 
 *Evidence 15 — Before the change, xinetd is listening on port 21; no port 6200 listener appears in this output.*
 
-![Search results locating the xinetd vsftpd configuration](../assets/screenshots/16-image16.png)
+![Search results locating the xinetd vsftpd configuration](../screenshots/16-img.png)
 
 *Evidence 16 — The service definition identifies `/usr/sbin/vsftpd`.*
 
@@ -165,11 +165,11 @@ sudo /etc/init.d/xinetd reload
 
 A subsequent local `netstat` check for ports 21 and 6200 returned no matching output. This is evidence that neither listener appeared in that local check at that moment. It is **not** proof that all attacker sessions were terminated or that the machine was fully cleaned.
 
-![Nano showing disable equals yes in the xinetd FTP service definition](../assets/screenshots/17-image17.png)
+![Nano showing disable equals yes in the xinetd FTP service definition](../screenshots/17-img.png)
 
 *Evidence 17 — The editor buffer shows the FTP service disabled.*
 
-![Saved configuration, successful xinetd reload and no matching listener output](../assets/screenshots/18-image18.png)
+![Saved configuration, successful xinetd reload and no matching listener output](../screenshots/18-img.png)
 
 *Evidence 18 — The configuration was saved, xinetd reloaded, and the filtered listener check returned no lines.*
 
@@ -185,7 +185,7 @@ In the visible post-change results, the open-port list begins with **22/tcp SSH*
 
 **Correction:** The source document describes closing “vsftp in port 22.” FTP was on **port 21**. Port **22** was SSH and remained visibly open. Disabling the xinetd FTP entry does not patch or uninstall the vulnerable software and does not secure the other services on the target.
 
-![Post-change scan showing SSH open on 22 and no FTP on 21 in the visible results](../assets/screenshots/19-image19.png)
+![Post-change scan showing SSH open on 22 and no FTP on 21 in the visible results](../screenshots/19-img.png)
 
 *Evidence 19 — Post-change Nmap output supports that FTP is no longer listed as open.*
 
