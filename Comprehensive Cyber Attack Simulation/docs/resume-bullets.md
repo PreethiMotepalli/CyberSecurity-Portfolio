@@ -1,7 +1,5 @@
 # Resume Bullet Points
 
-Choose two or three bullets that fit the role. These describe a **personal lab exercise**, not production or organizational security work. Adjust wording only to reflect what you actually did.
-
 ## Red-to-blue workflow
 
 - Conducted an end-to-end red-to-blue security exercise in a VirtualBox lab, moving from Nmap service enumeration and Metasploit exploitation to targeted xinetd remediation and post-change validation.
@@ -16,7 +14,7 @@ Choose two or three bullets that fit the role. These describe a **personal lab e
 
 ## Accuracy guardrails
 
-- Do not claim a separate privilege escalation: the captured shell was already identified as root, and no separate escalation step is shown.
-- Do not claim full host remediation, a patched vsftpd binary, or complete removal of attacker access; the evidence supports disabling the FTP entry and re-testing its exposure.
-- Do not call the recorded NAT setup an isolated network or describe the exercise as work in a production environment.
+- I did not claim a separate privilege escalation: the captured shell was already identified as root, and no separate escalation step is shown.
+- I did not claim full host remediation, a patched vsftpd binary, or complete removal of attacker access; the evidence supports disabling the FTP entry and re-testing its exposure.
+- I did not call the recorded NAT setup an isolated network or describe the exercise as work in a production environment.
 - The transfer was reported complete and a same-size destination file was listed; no checksum comparison was captured.
