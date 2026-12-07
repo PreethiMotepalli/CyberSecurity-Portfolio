@@ -27,6 +27,10 @@ Cybersecurity student with hands-on lab experience in SOC operations, network an
 * Architected a virtual Security Operations Center using **Splunk** for log aggregation and **Wazuh** for endpoint detection and response (EDR).
 * Ingested multi-source logs, built custom correlation dashboards, and analyzed the Splunk BOT dataset to reconstruct multi-stage cyber attack scenarios.
 
+### Comprehensive Cyber Attack Simulation
+* Enumerated, exploited, and mitigated a deliberately vulnerable FTP service in a Kali Linux–Metasploitable2 lab; documented evidence and re-tested the exposed path.
+* Investigated a lab FTP exposure using Nmap, Metasploit, Linux process and listener tools, and xinetd configuration review.
+
 ### Memory Forensics & Digital Investigation
 * Extracted and analyzed RAM memory dumps from infected endpoints using **Volatility** to identify rogue processes, injection techniques, and hidden network connections.
 
@@ -65,6 +69,4 @@ Cybersecurity student with hands-on lab experience in SOC operations, network an
 * **TryHackMe Profile:** [https://tryhackme.com/p/preethim12202](https://tryhackme.com/p/preethim12202)
 * **CTF Write-Ups:** [GitHub TryHackMe Solutions](https://github.com/PreethiMotepalli/CyberSecurity-Portfolio/tree/main/CTF_Scripts/TryHackMe_Solutions)
 * **Technical Writing (Medium):** [Management Wants a Word](https://medium.com/@preethim12202/management-wants-a-word-1a603c505ffd)
-```[cite: 1, 2]
-
-*(Note: I also fixed a minor spacing typo in your GitHub URL from `Preethi Motepalli` to `PreethiMotepalli` and corrected OCR `Al` to `AI` so all links and text work smoothly on GitHub).*
+```
