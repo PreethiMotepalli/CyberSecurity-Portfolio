@@ -30,6 +30,7 @@ The visible results included **21/tcp open, FTP, vsftpd 2.3.4**. Nmap also repor
 ## 2. Select the backdoor module and obtain access
 
 I launched the Metasploit Framework by running `msfconsole` on Kali Linux machine. Since the Nmap scan had identified **vsftpd 2.3.4** running on the target's port 21. 
+
 ![Starting Metasploit Framework](../screenshots/05-img.png)
 
 So, I searched Metasploit for modules associated with vsftpd and the search returned two relevant modules: one for denial-of-service vulnerability in vsftpd 2.3.2 and earlier, and another for the **vsftpd 2.3.4 backdoor**. Because the target was running version 2.3.4, I selected the backdoor module with `use`:
