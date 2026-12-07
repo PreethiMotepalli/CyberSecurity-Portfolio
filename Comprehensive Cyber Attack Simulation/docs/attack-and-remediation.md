@@ -23,11 +23,7 @@ The visible results included **21/tcp open, FTP, vsftpd 2.3.4**. Nmap also repor
 ![Victim interface showing 10.0.2.9](../screenshots/02-img.png)
 ![Continuation of the initial Nmap scan showing further service and host information](../screenshots/03-img.png)
 
-*Evidence 01 — Metasploitable2 interface and target address.*
-
 ![Initial Nmap scan showing FTP, SSH, Telnet and other services](../screenshots/01-img.png)
-
-*Evidence 02 — Additional visible scan output and host information.*
 
 ![Close-up of FTP service and anonymous login findings](../screenshots/04-img.png)
 
