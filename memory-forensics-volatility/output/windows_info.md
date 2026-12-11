@@ -3,7 +3,7 @@
 
 Volatility 3 Framework 2.28.2   PDB scanning finished                        
 
-Variable        Value
+Variable        |             Value
 
 - Kernel Base     0xf8046f200000
 - DTB     0x1aa000
