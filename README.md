@@ -32,7 +32,10 @@ Cybersecurity student with hands-on lab experience in SOC operations, network an
 * Investigated a lab FTP exposure using Nmap, Metasploit, Linux process and listener tools, and xinetd configuration review.
 
 ### Memory Forensics & Digital Investigation
-* Extracted and analyzed RAM memory dumps from infected endpoints using **Volatility** to identify rogue processes, injection techniques, and hidden network connections.
+* Acquired a 4.5 GB RAM image from a Windows 10 VM using Magnet RAM Capture and verified evidence integrity with matching SHA-256 hashes on the source and the Kali analysis machine.
+* Analysed the image with Volatility 3 across 12 plugins (pslist, pstree, psscan, cmdline, netscan, svcscan, malfind, dlllist, handles and others) to review 145 processes, parent-child relationships, services and network connections.
+* Cross-checked pslist against psscan to rule out hidden processes, and triaged 8 malfind hits, assessing them as Windows Defender engine behaviour because none had PE headers.
+* Documented the investigation in a GitHub write-up with a UTC timeline, mapped network connections to PIDs, recorded one unusual parent-child relationship (the capture tool itself) as expected and benign, and stated the lab's limitations.
 
 ### Full Attack Simulation & Network Traffic Analysis
 * Executed complete kill-chain simulations in isolated virtual environments (reconnaissance, exploitation, privilege escalation) and captured raw packets with **Wireshark** to identify Indicators of Compromise (IOCs).
