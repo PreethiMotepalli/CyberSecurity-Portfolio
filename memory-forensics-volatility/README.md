@@ -1,6 +1,6 @@
 # Windows Memory Forensics with Volatility 3
 
-A controlled Windows 10 memory-forensics lab using a RAM image acquired with Magnet RAM Capture and analyzed from Kali Linux with Volatility 3.
+A controlled Windows 10 memory-forensics lab using a RAM image (`Win10-Lab01.raw`) acquired with Magnet RAM Capture and analyzed from Kali Linux with Volatility 3.
 
 ## Project structure
 
@@ -17,15 +17,15 @@ memory-forensics-volatility/
 
 ## Environment
 
-- Evidence system: Windows 10, 64-bit, build 19045
+- Evidence system: Windows 10, 64-bit (Major/Minor: 15.19041, NtMajorVersion: 10, NtMinorVersion:0)
 - Analysis system: Kali Linux
 - Memory acquisition: Magnet RAM Capture
 - Analysis framework: Volatility 3 Framework 2.28.2
-- Evidence image: `Win10-Lab01.raw` (not included in this repository)
+- Evidence image: `Win10-Lab01.raw` 
 
-## Analysis performed
+## Analysis Scope & Key Observations
 
-The collected findings document records these Volatility plugins:
+Reviewed Volatility 3 outputs covered:
 
 - `windows.info`
 - `windows.pslist`
@@ -50,21 +50,13 @@ Network activity associated with PID 3860 was correlated with the `DoSvc` (Deliv
 
 ## Conclusion
 
-No definitive evidence of malicious activity was identified in the artifacts reviewed. This is a bounded lab investigation based on one memory image, not proof that the machine was never compromised.
+No definitive evidence of malicious compromise was established in the reviewed artifacts. This is a bounded point-in-time memory triage exercise—not proof that the endpoint was never compromised or that every unexamined artifact is benign.
 
 ## Screenshots
 
-Place the screenshots captured during the investigation in [`screenshots/`](screenshots/). Keep the original filenames if they are already referenced in your notes. Suggested coverage includes the Volatility results for `windows.info`, `pslist`, `pstree`, `psscan`, `netscan`, `cmdline`, `svcscan`, `malfind`, `dlllist`, `envars`, `handles`, and `modules`.
+Suggested coverage includes the Volatility results for `windows.info`, `pslist`, `pstree`, `psscan`, `netscan`, `cmdline`, `svcscan`, `malfind`, `dlllist`, `envars`, `handles`, and `modules`.
 
-**Important:** The screenshot image files were not present among the files accessible for this packaging step, so the folder is ready for them but this archive does not yet contain the actual images. Add your captured screenshots before publishing to GitHub.
-
-## Evidence handling
-
-Do not upload the raw RAM image (`Win10-Lab01.raw`) or unredacted memory artifacts to a public repository. Memory images can contain credentials, tokens, personal data, and other sensitive information. Review screenshots and redact usernames, IP addresses, tokens, and other sensitive details where appropriate.
-
-## Reproducing the analysis
-
-Run the relevant commands against your own local evidence copy, for example:
+## Reproducing Core Commands
 
 ```bash
 vol -f evidence/Win10-Lab01.raw windows.pslist
@@ -72,5 +64,3 @@ vol -f evidence/Win10-Lab01.raw windows.pstree
 vol -f evidence/Win10-Lab01.raw windows.netscan
 vol -f evidence/Win10-Lab01.raw windows.malfind
 ```
-
-The evidence image and local environment are intentionally excluded from this repository.
