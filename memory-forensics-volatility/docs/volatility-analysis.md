@@ -420,5 +420,3 @@ comm -23 /tmp/pslist_pids /tmp/psscan_pids    # in pslist only
 | 21 | `21-dlllist.png` | `windows.dlllist` |
 | 22 | `22-envars.png` | `windows.envars` |
 | 23 | `23-handles.png` | `windows.handles` |
-
-*Screenshots 01 and 18 have had the Windows Product ID and global IPv6 addresses blacked out. Plugins with no screenshot (`malfind`, `modules`, `registry.printkey` and the `pslist`/`psscan` cross-check) are documented from their saved output files.*
