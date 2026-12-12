@@ -1,4 +1,4 @@
-# Resume Bullets — Windows Memory Forensics Project
+# Windows Memory Forensics Project
 
 ## Project heading
 Memory Forensics & Digital Investigation | Volatility 3, Magnet RAM Capture, Kali Linux, VirtualBox | [GitHub link]
