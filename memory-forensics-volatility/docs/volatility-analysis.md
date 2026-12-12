@@ -2,18 +2,20 @@
 
 ## 1. Objective
 
-Examine a Windows 10 RAM image with Volatility 3 to practice memory-forensics triage: process enumeration, process relationship review, network artifact inspection, service correlation, and memory-region triage.
+Examined a Windows 10 RAM image (`Win10-Lab01.raw`) with Volatility 3 to practice memory-forensics triage: process enumeration, process relationship review, network artifact inspection, service correlation, and memory-region triage.
 
 ## 2. Lab details
 
 | Item | Value |
 |---|---|
-| Evidence OS | Windows 10, 64-bit, build 19045 |
+| Evidence OS | Windows 10, 64-bit (`15.19041`, Windows NT `10.0`) |
+![Initial Windows 10 info](../screenshots/s01.png)
+
 | Analysis OS | Kali Linux |
 | Acquisition utility | Magnet RAM Capture |
-| Framework | Volatility 3 Framework 2.28.2 |
-| Memory image | `Win10-Lab01.raw` |
-| Evidence integrity | Hash verification was performed; insert the recorded hash in the final evidence record |
+| Framework | Volatility 3 Framework `2.28.2` |
+| Memory image | `Win10-Lab01.raw` (not included in repository) |
+| Evidence integrity | Hash verification was performed; |
 
 ## 3. Plugins examined
 
