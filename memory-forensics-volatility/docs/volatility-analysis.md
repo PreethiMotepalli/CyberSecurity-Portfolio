@@ -9,7 +9,8 @@ Examined a Windows 10 RAM image (`Win10-Lab01.raw`) with Volatility 3 to practic
 | Item | Value |
 |---|---|
 | Evidence OS | Windows 10, 64-bit (`15.19041`, Windows NT `10.0`) |
-![Initial Windows 10 info](../screenshots/s01.png)
+
+![Initial Windows 10 info](../screeshots/s01.png)
 
 | Analysis OS | Kali Linux |
 | Acquisition utility | Magnet RAM Capture |
