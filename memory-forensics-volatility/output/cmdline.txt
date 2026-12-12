@@ -1,0 +1,149 @@
+Volatility 3 Framework 2.28.2
+
+PID	Process	Args
+
+4	System	-
+92	Registry	-
+332	smss.exe	\SystemRoot\System32\smss.exe
+424	csrss.exe	%SystemRoot%\system32\csrss.exe ObjectDirectory=\Windows SharedSection=1024,20480,768 Windows=On SubSystemType=Windows ServerDll=basesrv,1 ServerDll=winsrv:UserServerDllInitialization,3 ServerDll=sxssrv,4 ProfileControl=Off MaxRequestThreads=16
+488	wininit.exe	wininit.exe
+504	csrss.exe	%SystemRoot%\system32\csrss.exe ObjectDirectory=\Windows SharedSection=1024,20480,768 Windows=On SubSystemType=Windows ServerDll=basesrv,1 ServerDll=winsrv:UserServerDllInitialization,3 ServerDll=sxssrv,4 ProfileControl=Off MaxRequestThreads=16
+564	winlogon.exe	winlogon.exe
+632	services.exe	C:\Windows\system32\services.exe
+648	lsass.exe	C:\Windows\system32\lsass.exe
+748	svchost.exe	C:\Windows\system32\svchost.exe -k DcomLaunch -p
+772	fontdrvhost.ex	"fontdrvhost.exe"
+780	fontdrvhost.ex	"fontdrvhost.exe"
+868	svchost.exe	C:\Windows\system32\svchost.exe -k RPCSS -p
+920	svchost.exe	C:\Windows\system32\svchost.exe -k DcomLaunch -p -s LSM
+984	dwm.exe	"dwm.exe"
+628	svchost.exe	C:\Windows\System32\svchost.exe -k LocalServiceNetworkRestricted -p -s lmhosts
+860	svchost.exe	C:\Windows\system32\svchost.exe -k LocalServiceNoNetwork -p
+1084	svchost.exe	C:\Windows\system32\svchost.exe -k LocalServiceNetworkRestricted -p -s TimeBrokerSvc
+1096	svchost.exe	C:\Windows\System32\svchost.exe -k LocalServiceNetworkRestricted -p -s EventLog
+1104	svchost.exe	C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted -p -s NcbService
+1196	svchost.exe	C:\Windows\system32\svchost.exe -k netsvcs -p -s Schedule
+1248	svchost.exe	C:\Windows\system32\svchost.exe -k LocalService -p -s DispBrokerDesktopSvc
+1272	svchost.exe	C:\Windows\system32\svchost.exe -k netsvcs -p -s ProfSvc
+1284	svchost.exe	C:\Windows\system32\svchost.exe -k LocalService -p -s nsi
+1368	svchost.exe	C:\Windows\system32\svchost.exe -k LocalServiceNetworkRestricted -p -s Dhcp
+1400	svchost.exe	C:\Windows\system32\svchost.exe -k netsvcs -p -s UserManager
+1500	svchost.exe	C:\Windows\System32\svchost.exe -k NetworkService -p -s NlaSvc
+1604	svchost.exe	C:\Windows\System32\svchost.exe -k LocalService -p -s netprofm
+1664	svchost.exe	C:\Windows\system32\svchost.exe -k LocalService -p -s EventSystem
+1680	svchost.exe	C:\Windows\system32\svchost.exe -k LocalSystemNetworkRestricted -p -s SysMain
+1704	svchost.exe	C:\Windows\System32\svchost.exe -k netsvcs -p -s Themes
+1764	MemCompression	-
+1820	svchost.exe	C:\Windows\system32\svchost.exe -k netsvcs -p -s SENS
+1860	svchost.exe	C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted -p -s AudioEndpointBuilder
+1868	svchost.exe	C:\Windows\system32\svchost.exe -k LocalService -p -s FontCache
+1508	svchost.exe	C:\Windows\System32\svchost.exe -k LocalServiceNetworkRestricted -p
+1600	svchost.exe	C:\Windows\system32\svchost.exe -k NetworkService -p -s Dnscache
+1836	svchost.exe	C:\Windows\system32\svchost.exe -k LocalServiceNetworkRestricted -p -s WinHttpAutoProxySvc
+2132	svchost.exe	C:\Windows\System32\svchost.exe -k LocalServiceNetworkRestricted -p
+2164	svchost.exe	C:\Windows\system32\svchost.exe -k LocalServiceNetworkRestricted -p
+2236	svchost.exe	C:\Windows\system32\svchost.exe -k appmodel -p -s StateRepository
+2284	svchost.exe	C:\Windows\System32\svchost.exe -k netsvcs -p -s ShellHWDetection
+2428	spoolsv.exe	C:\Windows\System32\spoolsv.exe
+2472	svchost.exe	C:\Windows\system32\svchost.exe -k LocalServiceNoNetworkFirewall -p
+2496	svchost.exe	C:\Windows\System32\svchost.exe -k NetworkService -p -s LanmanWorkstation
+2668	svchost.exe	C:\Windows\system32\svchost.exe -k NetworkService -p -s CryptSvc
+2676	svchost.exe	C:\Windows\System32\svchost.exe -k utcsvc -p
+2684	svchost.exe	C:\Windows\System32\svchost.exe -k LocalServiceNoNetwork -p -s DPS
+2708	svchost.exe	C:\Windows\system32\svchost.exe -k netsvcs -p -s Winmgmt
+2772	svchost.exe	C:\Windows\system32\svchost.exe -k netsvcs -p -s LanmanServer
+2780	MpDefenderCore	"C:\ProgramData\Microsoft\Windows Defender\platform\4.18.26100.4-0\MpDefenderCoreService.exe"
+2812	svchost.exe	C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted -p -s TrkWks
+2824	wazuh-agent.ex	"C:\Program Files (x86)\ossec-agent\wazuh-agent.exe"
+2856	MsMpEng.exe	"C:\ProgramData\Microsoft\Windows Defender\platform\4.18.26100.4-0\MsMpEng.exe"
+2864	svchost.exe	C:\Windows\system32\svchost.exe -k netsvcs -p -s WpnService
+2924	svchost.exe	C:\Windows\System32\svchost.exe -k NetSvcs -p -s iphlpsvc
+2980	svchost.exe	C:\Windows\System32\svchost.exe -k LocalService -p -s WdiServiceHost
+3216	svchost.exe	C:\Windows\System32\svchost.exe -k LocalServiceNetworkRestricted -s RmSvc
+3416	SearchIndexer.	C:\Windows\system32\SearchIndexer.exe /Embedding
+3716	DefenderAiPlat	"C:\ProgramData\Microsoft\Windows Defender\platform\4.18.26100.4-0\DefenderAiPlatformHost.exe" "SOFTWARE\Microsoft\Windows Defender\DsRoot\4.18.26100.4"
+3560	dllhost.exe	C:\Windows\system32\DllHost.exe /Processid:{3EB3C877-1F16-487C-9050-104DBCD66683}
+3996	svchost.exe	C:\Windows\System32\svchost.exe -k LocalService -p -s LicenseManager
+348	svchost.exe	C:\Windows\system32\svchost.exe -k netsvcs -p -s wuauserv
+3860	svchost.exe	C:\Windows\System32\svchost.exe -k NetworkService -p -s DoSvc
+2332	svchost.exe	C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted -p -s StorSvc
+4352	NisSrv.exe	"C:\ProgramData\Microsoft\Windows Defender\platform\4.18.26100.4-0\NisSrv.exe"
+4540	svchost.exe	C:\Windows\system32\svchost.exe -k netsvcs -p -s TokenBroker
+5108	svchost.exe	C:\Windows\system32\svchost.exe -k LocalServiceAndNoImpersonation -p -s SSDPSRV
+4296	svchost.exe	C:\Windows\system32\svchost.exe -k LocalService -p -s CDPSvc
+2448	SgrmBroker.exe	C:\Windows\system32\SgrmBroker.exe
+3980	svchost.exe	C:\Windows\system32\svchost.exe -k netsvcs -p -s UsoSvc
+3464	svchost.exe	C:\Windows\system32\svchost.exe -k LocalService -s W32Time
+1140	taskhostw.exe	taskhostw.exe
+1260	MicrosoftEdgeU	"C:\Program Files (x86)\Microsoft\EdgeUpdate\MicrosoftEdgeUpdate.exe" /ua /installsource scheduler
+3208	svchost.exe	C:\Windows\System32\svchost.exe -k LocalServiceNetworkRestricted -p -s wscsvc
+4208	svchost.exe	-
+4448	svchost.exe	C:\Windows\System32\svchost.exe -k netsvcs -p
+4828	svchost.exe	-
+2844	MicrosoftEdgeU	"C:\Program Files (x86)\Microsoft\EdgeUpdate\MicrosoftEdgeUpdate.exe" /svc
+1412	DefenderSessio	"C:\ProgramData\Microsoft\Windows Defender\platform\4.18.26100.4-0\DefenderSessionHelper.exe"
+1828	sihost.exe	sihost.exe
+2204	svchost.exe	C:\Windows\system32\svchost.exe -k UnistackSvcGroup -s CDPUserSvc
+2116	svchost.exe	C:\Windows\system32\svchost.exe -k UnistackSvcGroup -s WpnUserService
+2808	taskhostw.exe	taskhostw.exe {222A245B-E637-4AE9-A93F-A59CA119A75E}
+2320	svchost.exe	C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted -p -s TabletInputService
+4948	ctfmon.exe	"ctfmon.exe"
+4996	userinit.exe	-
+2072	explorer.exe	C:\Windows\Explorer.EXE
+3412	svchost.exe	C:\Windows\system32\svchost.exe -k appmodel -p -s camsvc
+3840	svchost.exe	C:\Windows\system32\svchost.exe -k ClipboardSvcGroup -p -s cbdhsvc
+4736	dllhost.exe	C:\Windows\system32\DllHost.exe /Processid:{3EB3C877-1F16-487C-9050-104DBCD66683}
+5156	StartMenuExper	"C:\Windows\SystemApps\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\StartMenuExperienceHost.exe" -ServerName:App.AppXywbrabmsek0gm3tkwpr5kwzbs55tkqay.mca
+5228	RuntimeBroker.	C:\Windows\System32\RuntimeBroker.exe -Embedding
+5332	SearchApp.exe	"C:\Windows\SystemApps\Microsoft.Windows.Search_cw5n1h2txyewy\SearchApp.exe" -ServerName:CortanaUI.AppX8z9r6jm96hw4bsbneegw0kyxx296wr9t.mca
+5536	RuntimeBroker.	C:\Windows\System32\RuntimeBroker.exe -Embedding
+4280	RuntimeBroker.	C:\Windows\System32\RuntimeBroker.exe -Embedding
+3868	SecurityHealth	"C:\Windows\System32\SecurityHealthSystray.exe" 
+6120	SecurityHealth	C:\Windows\system32\SecurityHealthService.exe
+2300	OneDrive.exe	"C:\Users\Munni\AppData\Local\Microsoft\OneDrive\OneDrive.exe" /background
+5224	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --no-startup-window --win-session-start
+6048	svchost.exe	C:\Windows\system32\svchost.exe -k netsvcs -p -s Appinfo
+6160	svchost.exe	C:\Windows\system32\svchost.exe -k LocalSystemNetworkRestricted -p -s PcaSvc
+6220	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=crashpad-handler "--user-data-dir=C:\Users\Munni\AppData\Local\Microsoft\Edge\User Data" /prefetch:4 --monitor-self-annotation=ptype=crashpad-handler --user-stream-region=560,65568 "--database=C:\Users\Munni\AppData\Local\Microsoft\Edge\User Data\Crashpad" --annotation=IsOfficialBuild=1 --annotation=channel= --annotation=chromium-version=158.0.8127.89 "--annotation=exe=C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --annotation=plat=Win64 --annotation=prod=Edge --annotation=ver=158.0.4370.45 --initial-client-data=0x25c,0x260,0x264,0x258,0x304,0x7ff814b44650,0x7ff814b44660,0x7ff814b44670
+6512	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --startup-read-main-dll --metrics-shmem-handle=1972,i,14403558226539112498,16899885088988371673,524288 --field-trial-handle=2236,i,6362860267047189061,1029349565724024399,262144 --variations-seed-version --pseudonymization-salt-handle=2248,i,10794375546268214930,5325120105497438586,4 --trace-process-track-uuid=3190708989122997041 --mojo-platform-channel-handle=3580 /prefetch:3
+6520	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=gpu-process --gpu-recent-crash-count=0 --gpu-preferences=WAAAAAAAAABgAACBAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAAEAAAAAIAAAABAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --startup-read-main-dll --metrics-shmem-handle=1760,i,15684481241338542353,9817872456622816438,262144 --field-trial-handle=2236,i,6362860267047189061,1029349565724024399,262144 --variations-seed-version --pseudonymization-salt-handle=2248,i,10794375546268214930,5325120105497438586,4 --trace-process-track-uuid=3190708988185955192 --mojo-platform-channel-handle=2232 /prefetch:2
+6564	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=utility --utility-sub-type=storage.mojom.StorageService --lang=en-US --service-sandbox-type=service --startup-read-main-dll --metrics-shmem-handle=2640,i,14320224085960876642,7179597397856564168,524288 --field-trial-handle=2236,i,6362860267047189061,1029349565724024399,262144 --variations-seed-version --pseudonymization-salt-handle=2248,i,10794375546268214930,5325120105497438586,4 --trace-process-track-uuid=3190708990060038890 --mojo-platform-channel-handle=3708 /prefetch:8
+6956	copilotapp.exe	"C:\Program Files (x86)\Microsoft\Copilot\Application\copilotapp.exe" --no-startup-window --win-session-start
+7052	copilotapp.exe	"C:\Program Files (x86)\Microsoft\Copilot\Application\copilotapp.exe" --type=crashpad-handler "--user-data-dir=C:\Users\Munni\AppData\Local\Microsoft\Copilot\User Data" /prefetch:4 --monitor-self-annotation=ptype=crashpad-handler --user-stream-region=572,65568 "--database=C:\Users\Munni\AppData\Local\Microsoft\Copilot\User Data\Crashpad" --annotation=IsOfficialBuild=1 --annotation=channel= --annotation=chromium-version=158.0.8127.89 "--annotation=exe=C:\Program Files (x86)\Microsoft\Copilot\Application\copilotapp.exe" --annotation=plat=Win64 --annotation=prod=Copilot --annotation=ver=158.0.4370.45 --initial-client-data=0x260,0x264,0x268,0x25c,0x2bc,0x7ff814b44650,0x7ff814b44660,0x7ff814b44670
+6156	copilotapp.exe	"C:\Program Files (x86)\Microsoft\Copilot\Application\copilotapp.exe" --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --startup-read-main-dll --metrics-shmem-handle=2100,i,17795567070312164222,6621858714558072022,524288 --field-trial-handle=2564,i,5973454480186771018,4773263680509176382,262144 --variations-seed-version --pseudonymization-salt-handle=2568,i,9734382099652299500,16759900491420002170,4 --trace-process-track-uuid=3190708989122997041 --mojo-platform-channel-handle=2808 /prefetch:3
+6536	copilotapp.exe	"C:\Program Files (x86)\Microsoft\Copilot\Application\copilotapp.exe" --type=gpu-process --gpu-recent-crash-count=0 --gpu-preferences=WAAAAAAAAABgAACBAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAAEAAAAAIAAAABAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --startup-read-main-dll --metrics-shmem-handle=1960,i,7931158776874993174,14889288384947192087,262144 --field-trial-handle=2564,i,5973454480186771018,4773263680509176382,262144 --variations-seed-version --pseudonymization-salt-handle=2568,i,9734382099652299500,16759900491420002170,4 --trace-process-track-uuid=3190708988185955192 --mojo-platform-channel-handle=2560 /prefetch:2
+7188	copilotapp.exe	"C:\Program Files (x86)\Microsoft\Copilot\Application\copilotapp.exe" --type=utility --utility-sub-type=storage.mojom.StorageService --lang=en-US --service-sandbox-type=service --startup-read-main-dll --metrics-shmem-handle=2276,i,13405058528723166719,5828981829727349094,524288 --field-trial-handle=2564,i,5973454480186771018,4773263680509176382,262144 --variations-seed-version --pseudonymization-salt-handle=2568,i,9734382099652299500,16759900491420002170,4 --trace-process-track-uuid=3190708990060038890 --mojo-platform-channel-handle=3336 /prefetch:8
+7296	copilotapp.exe	"C:\Program Files (x86)\Microsoft\Copilot\Application\copilotapp.exe" --type=renderer --ntp-process --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1 --num-raster-threads=1 --renderer-client-id=5 --ram-no-pressure-read-main-dll --launch-time-ticks=262153722 --metrics-shmem-handle=3168,i,9087696356775634229,12187411521117078320,1048576 --field-trial-handle=2564,i,5973454480186771018,4773263680509176382,262144 --variations-seed-version --pseudonymization-salt-handle=2568,i,9734382099652299500,16759900491420002170,4 --trace-process-track-uuid=3190708990997080739 --mojo-platform-channel-handle=3452 /prefetch:1
+7304	copilotapp.exe	"C:\Program Files (x86)\Microsoft\Copilot\Application\copilotapp.exe" --type=renderer --top-chrome-webui --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1 --num-raster-threads=1 --renderer-client-id=6 --skip-read-main-dll --launch-time-ticks=262191165 --metrics-shmem-handle=3228,i,16120124982122729707,17025431065799723178,1048576 --field-trial-handle=2564,i,5973454480186771018,4773263680509176382,262144 --variations-seed-version --pseudonymization-salt-handle=2568,i,9734382099652299500,16759900491420002170,4 --trace-process-track-uuid=3190708991934122588 --mojo-platform-channel-handle=3496 /prefetch:1
+7716	copilotapp.exe	"C:\Program Files (x86)\Microsoft\Copilot\Application\copilotapp.exe" --type=renderer --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1 --num-raster-threads=1 --renderer-client-id=7 --skip-read-main-dll --launch-time-ticks=265204857 --metrics-shmem-handle=5132,i,4488793396626519786,4137097114293361334,1048576 --field-trial-handle=2564,i,5973454480186771018,4773263680509176382,262144 --variations-seed-version --pseudonymization-salt-handle=2568,i,9734382099652299500,16759900491420002170,4 --trace-process-track-uuid=3190708992871164437 --mojo-platform-channel-handle=5184 /prefetch:1
+7840	identity_helpe	-
+8028	copilotapp.exe	"C:\Program Files (x86)\Microsoft\Copilot\Application\copilotapp.exe" --type=renderer --extension-process --renderer-sub-type=extension --disable-gpu-compositing --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1 --num-raster-threads=1 --renderer-client-id=9 --skip-read-main-dll --launch-time-ticks=272750945 --metrics-shmem-handle=5900,i,11763816064770500705,14153968040050914066,1048576 --field-trial-handle=2564,i,5973454480186771018,4773263680509176382,262144 --variations-seed-version --pseudonymization-salt-handle=2568,i,9734382099652299500,16759900491420002170,4 --trace-process-track-uuid=3190708994745248135 --mojo-platform-channel-handle=5924 /prefetch:2
+6544	MicrosoftEdgeU	"C:\Program Files (x86)\Microsoft\EdgeUpdate\MicrosoftEdgeUpdate.exe" /c
+7064	copilotapphost	"C:\Program Files (x86)\Microsoft\Copilot\Application\undocked_copilot\copilotapphost.exe" --launch connect-to-browser --browser-owned --launch-undocked-bridge-framing v1
+3976	svchost.exe	C:\Windows\system32\svchost.exe -k UnistackSvcGroup
+2008	TextInputHost.	"C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\TextInputHost.exe" -ServerName:InputApp.AppXjd5de1g66v206tj52m9d0dtpppx4cgpn.mca
+6980	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=renderer --pdf-upsell-enabled --disable-gpu-compositing --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1 --num-raster-threads=1 --renderer-client-id=13 --skip-read-main-dll --launch-time-ticks=415138566 --metrics-shmem-handle=6616,i,1871616694694267249,1308313555852139800,1048576 --field-trial-handle=2236,i,6362860267047189061,1029349565724024399,262144 --variations-seed-version --pseudonymization-salt-handle=2248,i,10794375546268214930,5325120105497438586,4 --trace-process-track-uuid=3190708998493415531 --mojo-platform-channel-handle=6272 /prefetch:1
+7508	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=renderer --pdf-upsell-enabled --disable-gpu-compositing --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1 --num-raster-threads=1 --renderer-client-id=16 --skip-read-main-dll --launch-time-ticks=418923703 --metrics-shmem-handle=6804,i,14485198115473729783,15919163295370884337,1048576 --field-trial-handle=2236,i,6362860267047189061,1029349565724024399,262144 --variations-seed-version --pseudonymization-salt-handle=2248,i,10794375546268214930,5325120105497438586,4 --trace-process-track-uuid=3190709001304541078 --mojo-platform-channel-handle=6808 /prefetch:1
+7076	svchost.exe	C:\Windows\System32\svchost.exe -k LocalSystemNetworkRestricted -p -s WdiSystemHost
+4244	svchost.exe	C:\Windows\system32\svchost.exe -k netsvcs -p -s lfsvc
+5688	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=utility --utility-sub-type=edge_search_indexer.mojom.SearchIndexerInterfaceBroker --lang=en-US --service-sandbox-type=search_indexer --message-loop-type-ui --ram-no-pressure-read-main-dll --metrics-shmem-handle=5872,i,17443676934998876619,9215104983987330304,524288 --field-trial-handle=2236,i,6362860267047189061,1029349565724024399,262144 --variations-seed-version --pseudonymization-salt-handle=2248,i,10794375546268214930,5325120105497438586,4 --trace-process-track-uuid=3190709003178624776 --mojo-platform-channel-handle=5972 /prefetch:8
+3348	UserOOBEBroker	C:\Windows\System32\oobe\UserOOBEBroker.exe -Embedding
+5164	dllhost.exe	C:\Windows\system32\DllHost.exe /Processid:{7966B4D8-4FDC-4126-A10B-39A3209AD251}
+4744	dllhost.exe	C:\Windows\system32\DllHost.exe /Processid:{973D20D7-562D-44B9-B70B-5A0F49CCDF3F}
+8264	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=utility --utility-sub-type=audio.mojom.AudioService --lang=en-US --service-sandbox-type=audio --ram-no-pressure-read-main-dll --metrics-shmem-handle=6836,i,12690080594698794060,9893818669876269825,524288 --field-trial-handle=2236,i,6362860267047189061,1029349565724024399,262144 --variations-seed-version --pseudonymization-salt-handle=2248,i,10794375546268214930,5325120105497438586,4 --trace-process-track-uuid=3190709004115666625 --mojo-platform-channel-handle=6816 /prefetch:8
+8272	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=utility --utility-sub-type=video_capture.mojom.VideoCaptureService --lang=en-US --service-sandbox-type=none --skip-read-main-dll --metrics-shmem-handle=6868,i,14523560498522346222,9683456018409794643,524288 --field-trial-handle=2236,i,6362860267047189061,1029349565724024399,262144 --variations-seed-version --pseudonymization-salt-handle=2248,i,10794375546268214930,5325120105497438586,4 --trace-process-track-uuid=3190709005052708474 --mojo-platform-channel-handle=6252 /prefetch:8
+5064	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=renderer --pdf-upsell-enabled --disable-gpu-compositing --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1 --num-raster-threads=1 --renderer-client-id=22 --ram-no-pressure-read-main-dll --launch-time-ticks=1018718281 --metrics-shmem-handle=5840,i,5395559252013509925,4150505234357906065,1048576 --field-trial-handle=2236,i,6362860267047189061,1029349565724024399,262144 --variations-seed-version --pseudonymization-salt-handle=2248,i,10794375546268214930,5325120105497438586,4 --trace-process-track-uuid=3190709006926792172 --mojo-platform-channel-handle=7596 /prefetch:1
+8468	msedge.exe	"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --type=renderer --pdf-upsell-enabled --disable-gpu-compositing --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1 --num-raster-threads=1 --renderer-client-id=23 --skip-read-main-dll --launch-time-ticks=1025619583 --metrics-shmem-handle=7788,i,3744307717179359316,1566266878745825076,1048576 --field-trial-handle=2236,i,6362860267047189061,1029349565724024399,262144 --variations-seed-version --pseudonymization-salt-handle=2248,i,10794375546268214930,5325120105497438586,4 --trace-process-track-uuid=3190709007863834021 --mojo-platform-channel-handle=6768 /prefetch:1
+4808	FileCoAuth.exe	"C:\Users\Munni\AppData\Local\Microsoft\OneDrive\26.212.1029.0006\FileCoAuth.exe" -Embedding
+8532	MRCv120.exe	"C:\Users\Munni\Downloads\MRCv120.exe" 
+4980	svchost.exe	C:\Windows\system32\svchost.exe -k wsappx -p -s AppXSvc
+4628	SearchApp.exe	"C:\Windows\SystemApps\Microsoft.Windows.Search_cw5n1h2txyewy\SearchApp.exe" -ServerName:ShellFeedsUI.AppX88fpyyrd21w8wqe62wzsjh5agex7tf1e.mca
+8812	svchost.exe	C:\Windows\system32\svchost.exe -k netsvcs -p -s wlidsvc
+5312	msedgewebview2	"C:\Program Files (x86)\Microsoft\EdgeWebView\Application\158.0.4370.45\msedgewebview2.exe" --embedded-browser-webview=1 --webview-exe-name=SearchApp.exe --webview-exe-version=10.0.19041.3758 --user-data-dir="C:\Users\Munni\AppData\Local\Packages\Microsoft.Windows.Search_cw5n1h2txyewy\LocalState\EBWebView" --noerrdialogs --enable-features=msEmbeddedBrowserVisualHosting --lang=en-US --mojo-named-platform-channel-pipe=4628.6868.12608434535677579913
+5076	msedgewebview2	"C:\Program Files (x86)\Microsoft\EdgeWebView\Application\158.0.4370.45\msedgewebview2.exe" --type=crashpad-handler --user-data-dir=C:\Users\Munni\AppData\Local\Packages\Microsoft.Windows.Search_cw5n1h2txyewy\LocalState\EBWebView /prefetch:4 --monitor-self-annotation=ptype=crashpad-handler --user-stream-region=280,65568 --database=C:\Users\Munni\AppData\Local\Packages\Microsoft.Windows.Search_cw5n1h2txyewy\LocalState\EBWebView\Crashpad --annotation=IsOfficialBuild=1 --annotation=channel= --annotation=chromium-version=158.0.8127.89 "--annotation=exe=C:\Program Files (x86)\Microsoft\EdgeWebView\Application\158.0.4370.45\msedgewebview2.exe" --annotation=plat=Win64 "--annotation=prod=Edge WebView2" --annotation=ver=158.0.4370.45 --initial-client-data=0x160,0x164,0x168,0x13c,0x170,0x7ff814b44650,0x7ff814b44660,0x7ff814b44670
+5936	msedgewebview2	"C:\Program Files (x86)\Microsoft\EdgeWebView\Application\158.0.4370.45\msedgewebview2.exe" --type=gpu-process --gpu-recent-crash-count=0 --noerrdialogs --user-data-dir="C:\Users\Munni\AppData\Local\Packages\Microsoft.Windows.Search_cw5n1h2txyewy\LocalState\EBWebView" --webview-exe-name=SearchApp.exe --webview-exe-version=10.0.19041.3758 --embedded-browser-webview=1 --gpu-preferences=WAAAAAAAAABgAACBAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAAEAAAAAIAAAABAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --startup-read-main-dll --metrics-shmem-handle=1684,i,5118634732675903970,15889921276782649206,262144 --field-trial-handle=2288,i,12661351975715852587,2900095506102552165,262144 --enable-features=msEmbeddedBrowserVisualHosting --variations-seed-version --pseudonymization-salt-handle=2292,i,10115442054272660765,9777390724102732415,4 --trace-process-track-uuid=3190708988185955192 --mojo-platform-channel-handle=2284 /prefetch:2
+1924	msedgewebview2	"C:\Program Files (x86)\Microsoft\EdgeWebView\Application\158.0.4370.45\msedgewebview2.exe" --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --noerrdialogs --user-data-dir="C:\Users\Munni\AppData\Local\Packages\Microsoft.Windows.Search_cw5n1h2txyewy\LocalState\EBWebView" --webview-exe-name=SearchApp.exe --webview-exe-version=10.0.19041.3758 --embedded-browser-webview=1 --startup-read-main-dll --metrics-shmem-handle=1860,i,9064657187687177933,11768525330981895890,524288 --field-trial-handle=2288,i,12661351975715852587,2900095506102552165,262144 --enable-features=msEmbeddedBrowserVisualHosting --variations-seed-version --pseudonymization-salt-handle=2292,i,10115442054272660765,9777390724102732415,4 --trace-process-track-uuid=3190708989122997041 --mojo-platform-channel-handle=2500 /prefetch:3
+4560	msedgewebview2	"C:\Program Files (x86)\Microsoft\EdgeWebView\Application\158.0.4370.45\msedgewebview2.exe" --type=utility --utility-sub-type=storage.mojom.StorageService --lang=en-US --service-sandbox-type=service --noerrdialogs --user-data-dir="C:\Users\Munni\AppData\Local\Packages\Microsoft.Windows.Search_cw5n1h2txyewy\LocalState\EBWebView" --webview-exe-name=SearchApp.exe --webview-exe-version=10.0.19041.3758 --embedded-browser-webview=1 --startup-read-main-dll --metrics-shmem-handle=2920,i,7072111922714782871,16624270975684269368,524288 --field-trial-handle=2288,i,12661351975715852587,2900095506102552165,262144 --enable-features=msEmbeddedBrowserVisualHosting --variations-seed-version --pseudonymization-salt-handle=2292,i,10115442054272660765,9777390724102732415,4 --trace-process-track-uuid=3190708990060038890 --mojo-platform-channel-handle=2948 /prefetch:8
+9104	msedgewebview2	"C:\Program Files (x86)\Microsoft\EdgeWebView\Application\158.0.4370.45\msedgewebview2.exe" --type=renderer --noerrdialogs --user-data-dir="C:\Users\Munni\AppData\Local\Packages\Microsoft.Windows.Search_cw5n1h2txyewy\LocalState\EBWebView" --webview-exe-name=SearchApp.exe --webview-exe-version=10.0.19041.3758 --embedded-browser-webview=1 --video-capture-use-gpu-memory-buffer --lang=en-US --device-scale-factor=1 --num-raster-threads=1 --renderer-client-id=5 --ram-no-pressure-read-main-dll --launch-time-ticks=1439034006 --metrics-shmem-handle=3848,i,8165726558078125432,16981927449703152530,1048576 --field-trial-handle=2288,i,12661351975715852587,2900095506102552165,262144 --enable-features=msEmbeddedBrowserVisualHosting --variations-seed-version --pseudonymization-salt-handle=2292,i,10115442054272660765,9777390724102732415,4 --trace-process-track-uuid=3190708990997080739 --mojo-platform-channel-handle=3860 /prefetch:1
+6864	WmiPrvSE.exe	C:\Windows\system32\wbem\wmiprvse.exe
+2900	svchost.exe	C:\Windows\System32\svchost.exe -k netsvcs -p -s BITS
